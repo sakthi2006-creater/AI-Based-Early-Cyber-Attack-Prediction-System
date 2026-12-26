@@ -2,14 +2,14 @@
 
 > **Audit Date:** 2026-12-21  
 > **Project:** AI-Based Early Cyber Attack Prediction System (`CYBERSHIELD AI 2.0` upgrade baseline)  
-> **Inspected Local Root:** `d:\real project\AI-Based-Early-Cyber-Attack-Prediction-System-main\AI-Based-Early-Cyber-Attack-Prediction-System-main`  
-> **GitHub Reference:** `https://github.com/sakthi2006-creater/AI-Based-Early-Cyber-Attack-Prediction-System` (`main` branch)
+> **Inspected Local Root:** `<project-root>`  
+> **GitHub Reference:** *(historical repository URL removed during pre-publication privacy cleanup)*
 
 ---
 
 ## 1. Repository & Workspace Baseline
 
-- **Directory Layout:** The active workspace contains a nested project directory `AI-Based-Early-Cyber-Attack-Prediction-System-main/` housing `package.json`, `src/`, `public/`, and config files. The path `C:\Users\USER\Downloads\AI-Based-Early-Cyber-Attack-Prediction-System` does not exist on disk.
+- **Directory Layout:** The active workspace contains a nested project directory `AI-Based-Early-Cyber-Attack-Prediction-System-main/` housing `package.json`, `src/`, `public/`, and config files. The legacy downloads path referenced in earlier notes does not exist on disk.
 - **Git Status:** Neither the outer folder nor the inner project folder contains a `.git` directory (`git status` exits with `fatal: not a git repository`). The local copy appears to be a downloaded GitHub archive (`main`).
 - **GitHub `main` Comparison:** Comparing the local file tree against the GitHub `main` branch tree via the GitHub Trees API shows an identical 76-file structure (`.gitignore`, `README.md`, `bun.lock`, `bun.lockb`, `package-lock.json`, `package.json`, `components.json`, `src/`, `public/`, config files). Note: `node_modules/` and `dist/` were generated locally during verification.
 - **README vs. Reality Discrepancy:** [README.md](../README.md) describes `frontend/`, `backend/`, `models/`, `dataset/`, Express.js, Python/Scikit-learn, and PostgreSQL/SQLite. **None of those backend, ML, or database directories exist** in either the local workspace or the GitHub `main` branch. The actual application is a 100% client-side Vite + React + TypeScript SPA.

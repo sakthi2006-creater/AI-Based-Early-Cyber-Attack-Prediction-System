@@ -1,7 +1,7 @@
 # CYBERSHIELD AI 2.0 — GitHub Release Preparation Report
 
 **Date:** 2026-12-26
-**Project Root:** `d:\real project\AI-Based-Early-Cyber-Attack-Prediction-System-main\AI-Based-Early-Cyber-Attack-Prediction-System-main`
+**Project Root:** `<project-root>`
 
 ## 1. Repository Status
 - **Prior Git State:** No `.git` directory existed in either the outer or inner folder.
@@ -47,7 +47,7 @@ Hardened `.gitignore` explicitly excludes:
 - **Push Result:** **Pending remote configuration** (`git remote -v` is empty; GitHub CLI `gh` is not installed).
 - **Recommended First Publication:** Create a **private** repository on GitHub (without initializing a README, `.gitignore`, or license), then run:
   ```powershell
-  cd "d:\real project\AI-Based-Early-Cyber-Attack-Prediction-System-main\AI-Based-Early-Cyber-Attack-Prediction-System-main"
+  cd "<project-root>"
   git remote add origin https://github.com/<your-username>/<your-repo-name>.git
   git fetch origin
   git push -u origin main

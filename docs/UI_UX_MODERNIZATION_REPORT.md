@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-25  
 **Scope:** Complete product-level UI/UX transformation replacing generic dashboard chrome with distinctive, purpose-built cyber defense workspaces across WATCH, DETECT, TRACE, RESPOND, INSIGHTS, and ADMINISTRATION.  
-**Safety Backup:** `d:\real project\backups\cybershield-ui-rev2-20261225-205948` (342 files)  
+**Safety Backup:** `<backup-dir>/cybershield-ui-rev2-20261225-205948` (342 files)  
 **Constraints Preserved:** Zero backend, PostgreSQL schema, API contract, or RBAC changes. React Router `7.18.8`, Zod `4.6.7`, and localhost-only Vite (`127.0.0.1`) preserved. **Phase 17 has not been started.**
 
 ---

@@ -3,7 +3,7 @@
 **Date:** 2026-12-25  
 **Verdict:** **PASS (with documented non-blocking dependency & operational limitations)**  
 **Scope:** Complete security, regression, reliability, responsive, and performance audit across Phases 0–15. No Phase 17 deployment work started.  
-**Safety Backup:** `d:\real project\backups\cybershield-phase16-20261225-201729`
+**Safety Backup:** `<backup-dir>/cybershield-phase16-20261225-201729`
 
 ---
 

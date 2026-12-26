@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="CYBERSHIELD AI 2.0 — 3D Isometric Cyber Defense Hero Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D19"/>
+      <stop offset="50%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#111C31"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="76%" cy="48%" r="38%">
+      <stop offset="0%" stop-color="#4E79FF" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#4E79FF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="redGlow" cx="90%" cy="22%" r="22%">
+      <stop offset="0%" stop-color="#F05C6C" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shieldBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7695FF"/>
+      <stop offset="55%" stop-color="#4E79FF"/>
+      <stop offset="100%" stop-color="#55C6A1"/>
+    </linearGradient>
+    <linearGradient id="shieldBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B2A43" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="beamBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4E79FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7695FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#55C6A1" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E304D" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="420" rx="18" fill="url(#bgGrad)"/>
+  <rect width="1200" height="420" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="420" rx="18" fill="url(#blueGlow)"/>
+  <rect width="1200" height="420" rx="18" fill="url(#redGlow)"/>
+  <rect x="1" y="1" width="1198" height="418" rx="17" fill="none" stroke="#22314B" stroke-width="1.5"/>
+
+  <!-- Top accent bar -->
+  <rect x="48" y="0" width="260" height="3" rx="1.5" fill="#4E79FF"/>
+  <rect x="316" y="0" width="60" height="3" rx="1.5" fill="#55C6A1"/>
+  <rect x="384" y="0" width="32" height="3" rx="1.5" fill="#F05C6C"/>
+
+  <!-- Left Copy Block -->
+  <g transform="translate(64, 78)">
+    <!-- Pill badge -->
+    <rect x="0" y="0" width="256" height="28" rx="14" fill="#141F33" stroke="#2E4A7D" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#55C6A1"/>
+    <text x="30" y="18.5" fill="#7695FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4">ENTERPRISE SOC PLATFORM</text>
+
+    <!-- Title -->
+    <text x="0" y="92" fill="#EDF2FA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">CYBERSHIELD</text>
+    <text x="0" y="144" fill="#4E79FF" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="44" font-weight="800" letter-spacing="2">AI 2.0</text>
+
+    <!-- Tagline -->
+    <text x="0" y="186" fill="#A3ADC0" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="400">AI-Assisted Early Cyber Attack Prediction &amp; Security Operations</text>
+    <text x="0" y="210" fill="#7D8BA6" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">Network Ingestion · Anomaly Screening · Forensics · Incidents · Reporting</text>
+
+    <!-- Mini telemetry pills -->
+    <g transform="translate(0, 238)">
+      <rect x="0" y="0" width="128" height="32" rx="8" fill="#141F33" stroke="#293851"/>
+      <circle cx="16" cy="16" r="3.5" fill="#4E79FF"/>
+      <text x="28" y="20" fill="#EDF2FA" font-family="ui-monospace, monospace" font-size="11" font-weight="600">5 SOC Zones</text>
+
+      <rect x="140" y="0" width="124" height="32" rx="8" fill="#141F33" stroke="#293851"/>
+      <circle cx="156" cy="16" r="3.5" fill="#55C6A1"/>
+      <text x="168" y="20" fill="#EDF2FA" font-family="ui-monospace, monospace" font-size="11" font-weight="600">24 Pages</text>
+
+      <rect x="276" y="0" width="154" height="32" rx="8" fill="#141F33" stroke="#293851"/>
+      <circle cx="292" cy="16" r="3.5" fill="#E8B45B"/>
+      <text x="304" y="20" fill="#EDF2FA" font-family="ui-monospace, monospace" font-size="11" font-weight="600">PostgreSQL 17</text>
+
+      <rect x="442" y="0" width="136" height="32" rx="8" fill="#141F33" stroke="#293851"/>
+      <circle cx="458" cy="16" r="3.5" fill="#F05C6C"/>
+      <text x="470" y="20" fill="#EDF2FA" font-family="ui-monospace, monospace" font-size="11" font-weight="600">RBAC + Audit</text>
+    </g>
+  </g>
+
+  <!-- Right 3D Isometric Shield + Network Globe -->
+  <g transform="translate(910, 210)">
+    <!-- Isometric ground planes -->
+    <polygon points="0,128 190,64 0,0 -190,64" fill="#141F33" fill-opacity="0.55" stroke="#293851" stroke-width="1"/>
+    <polygon points="0,104 140,56 0,8 -140,56" fill="#1B2A43" fill-opacity="0.45" stroke="#4E79FF" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- Orbital rings -->
+    <ellipse cx="0" cy="-6" rx="175" ry="62" fill="none" stroke="#2A4678" stroke-width="1.2" stroke-dasharray="6 8"/>
+    <ellipse cx="0" cy="-6" rx="132" ry="44" fill="none" stroke="#4E79FF" stroke-opacity="0.65" stroke-width="1.4" transform="rotate(-14)"/>
+    <ellipse cx="0" cy="-6" rx="115" ry="115" fill="none" stroke="#1E355A" stroke-width="1" stroke-dasharray="3 7"/>
+
+    <!-- Network vectors -->
+    <path d="M -150,-42 Q -70,-110 0,-60" fill="none" stroke="#4E79FF" stroke-width="1.8" stroke-opacity="0.8"/>
+    <path d="M 145,-72 Q 80,-120 0,-56" fill="none" stroke="#F05C6C" stroke-width="1.8" stroke-opacity="0.85" stroke-dasharray="5 4"/>
+    <path d="M -128,48 Q -50,15 0,40" fill="none" stroke="#55C6A1" stroke-width="1.6" stroke-opacity="0.75"/>
+    <path d="M 152,24 Q 82,-10 0,32" fill="none" stroke="#7695FF" stroke-width="1.6" stroke-opacity="0.75"/>
+
+    <!-- Satellite nodes -->
+    <circle cx="-150" cy="-42" r="6" fill="#0B1220" stroke="#4E79FF" stroke-width="2"/>
+    <circle cx="-150" cy="-42" r="2" fill="#7695FF"/>
+    <circle cx="145" cy="-72" r="7" fill="#0B1220" stroke="#F05C6C" stroke-width="2"/>
+    <circle cx="145" cy="-72" r="2.5" fill="#F05C6C"/>
+    <circle cx="-128" cy="48" r="5.5" fill="#0B1220" stroke="#55C6A1" stroke-width="2"/>
+    <circle cx="152" cy="24" r="5.5" fill="#0B1220" stroke="#7695FF" stroke-width="2"/>
+    <circle cx="52" cy="-126" r="4.5" fill="#E8B45B"/>
+
+    <!-- Central 3D Shield -->
+    <g transform="translate(0, -14)">
+      <!-- Depth shadow shield -->
+      <path d="M 6,-92 L 74,-66 L 74,-4 C 74,42 40,78 6,96 C -28,78 -62,42 -62,-4 L -62,-66 Z" fill="#070D19" opacity="0.65"/>
+      <!-- Main shield -->
+      <path d="M 0,-96 L 68,-70 L 68,-8 C 68,38 34,74 0,92 C -34,74 -68,38 -68,-8 L -68,-70 Z" fill="url(#shieldBody)" stroke="url(#shieldBorder)" stroke-width="3.2" stroke-linejoin="round"/>
+      <!-- Inner facet -->
+      <path d="M 0,-80 L 54,-59 L 54,-10 C 54,28 27,57 0,72 C -27,57 -54,28 -54,-10 L -54,-59 Z" fill="#141F33" stroke="#4E79FF" stroke-opacity="0.45" stroke-width="1.2"/>
+      <!-- Center vertical split highlight -->
+      <path d="M 0,-80 L 54,-59 L 54,-10 C 54,28 27,57 0,72 Z" fill="#4E79FF" fill-opacity="0.08"/>
+      <!-- Inner network padlock/core icon -->
+      <rect x="-18" y="-8" width="36" height="28" rx="6" fill="#0B1220" stroke="#7695FF" stroke-width="2.2"/>
+      <path d="M -10,-8 V -19 C -10,-27 10,-27 10,-19 V -8" fill="none" stroke="#7695FF" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="0" cy="4" r="3.5" fill="#55C6A1"/>
+      <line x1="0" y1="7" x2="0" y2="14" stroke="#55C6A1" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+
+    <!-- Bottom beam line -->
+    <line x1="-180" y1="138" x2="180" y2="138" stroke="url(#beamBlue)" stroke-width="2"/>
+  </g>
+</svg>

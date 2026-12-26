@@ -1,7 +1,7 @@
 # CYBERSHIELD AI 2.0 — Complete Application UI Redesign Report (Pages 06–24)
 
 **Date:** 2026-12-26
-**Safety Backup:** `d:\real project\backups\cybershield-bulk-ui-20261226-140907` (361 files)
+**Safety Backup:** `<backup-dir>/cybershield-bulk-ui-20261226-140907` (361 files)
 **Scope:** Bulk visual modernization of remaining 19 registered pages (`06`–`24`), preserving approved Pages `01`–`05`, backend API contracts, PostgreSQL schema, auth/CSRF/RBAC, and strict data-honesty disclosures.
 
 ## 1. Preserved Approved Pages (`01`–`05`)
@@ -32,7 +32,7 @@
   - Exact pathname match: **19/19 PASS**
   - Page/console runtime errors: **0**
   - Horizontal overflows: **0**
-- **Screenshots:** Saved under `C:\Users\USER\.gemini\antigravity\brain\84606d54-ec60-4dcf-ae02-0606fcde5900\ui_all_pages\desktop\` and `...\mobile\` with JSON matrix at `qa_matrix_results.json`.
+- **Screenshots:** Saved in local untracked QA artifact folders (`ui_all_pages/desktop/` and `ui_all_pages/mobile/`) with summary matrix `qa_matrix_results.json`.
 
 ## 4. Honest Limitations & Boundaries
 - All demo/session-only states remain clearly badged (`DEMO DATA`, `SESSION-ONLY TRIAGE`, `INSUFFICIENT DATA`, `NO TRAINED MODEL AVAILABLE`).

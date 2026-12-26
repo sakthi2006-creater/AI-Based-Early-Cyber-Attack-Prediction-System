@@ -3,7 +3,7 @@
 **Verdict: PASS**  
 **Date:** 2026-12-25  
 **Scope:** Verification, regression closure, and documentation for Phase 15 (no Phase 16 work started).  
-**Safety Backup:** `d:\real project\backups\cybershield-phase15-verify-20261225-201032`
+**Safety Backup:** `<backup-dir>/cybershield-phase15-verify-20261225-201032`
 
 ---
 

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 540" width="1180" height="540" role="img" aria-label="CYBERSHIELD AI 2.0 System Architecture Diagram">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080F1D"/>
+      <stop offset="100%" stop-color="#0E182B"/>
+    </linearGradient>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4E79FF"/>
+    </marker>
+    <marker id="arrowMint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#55C6A1"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E8B45B"/>
+    </marker>
+  </defs>
+
+  <rect width="1180" height="540" rx="16" fill="url(#archBg)" stroke="#22314B" stroke-width="1.5"/>
+  <text x="36" y="42" fill="#EDF2FA" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="700">System Architecture — Verified Repository Layers</text>
+  <text x="36" y="64" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="11">React 18 / Vite 5  ·  FastAPI / SQLAlchemy  ·  WebSocket Telemetry  ·  scikit-learn ML  ·  PostgreSQL 17</text>
+
+  <!-- Layer 1: Actors / Sources -->
+  <g transform="translate(36, 98)">
+    <rect width="204" height="190" rx="12" fill="#141F33" stroke="#293851"/>
+    <rect width="204" height="3" rx="1.5" fill="#7695FF"/>
+    <text x="16" y="28" fill="#7695FF" font-family="ui-monospace, monospace" font-size="10" font-weight="700">01 · USERS &amp; SOURCES</text>
+    <rect x="16" y="46" width="172" height="54" rx="8" fill="#0B1220" stroke="#2E4A7D"/>
+    <text x="102" y="69" text-anchor="middle" fill="#EDF2FA" font-family="Inter, sans-serif" font-size="13" font-weight="600">Security Analyst</text>
+    <text x="102" y="88" text-anchor="middle" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="10">Browser · RBAC Session</text>
+    <rect x="16" y="114" width="172" height="58" rx="8" fill="#0B1220" stroke="#293851"/>
+    <text x="102" y="138" text-anchor="middle" fill="#EDF2FA" font-family="Inter, sans-serif" font-size="12" font-weight="600">Offline Uploads / Sensors</text>
+    <text x="102" y="156" text-anchor="middle" fill="#E8B45B" font-family="ui-monospace, monospace" font-size="9.5">CSV · Zeek · Suricata · PCAP</text>
+  </g>
+
+  <!-- Layer 2: Frontend -->
+  <g transform="translate(278, 98)">
+    <rect width="222" height="190" rx="12" fill="#141F33" stroke="#4E79FF" stroke-opacity="0.65"/>
+    <rect width="222" height="3" rx="1.5" fill="#4E79FF"/>
+    <text x="16" y="28" fill="#7695FF" font-family="ui-monospace, monospace" font-size="10" font-weight="700">02 · FRONTEND (PORT 8080)</text>
+    <text x="16" y="54" fill="#EDF2FA" font-family="Inter, sans-serif" font-size="14" font-weight="700">React 18 + TypeScript + Vite</text>
+    <text x="16" y="76" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="10">Tailwind · shadcn/ui · Recharts</text>
+    <rect x="16" y="92" width="90" height="34" rx="6" fill="#1B2A43"/>
+    <text x="61" y="113" text-anchor="middle" fill="#EDF2FA" font-family="ui-monospace, monospace" font-size="10">01 WATCH</text>
+    <rect x="116" y="92" width="90" height="34" rx="6" fill="#1B2A43"/>
+    <text x="161" y="113" text-anchor="middle" fill="#F05C6C" font-family="ui-monospace, monospace" font-size="10">02 DETECT</text>
+    <rect x="16" y="134" width="90" height="34" rx="6" fill="#1B2A43"/>
+    <text x="61" y="155" text-anchor="middle" fill="#7695FF" font-family="ui-monospace, monospace" font-size="10">03 TRACE</text>
+    <rect x="116" y="134" width="90" height="34" rx="6" fill="#1B2A43"/>
+    <text x="161" y="155" text-anchor="middle" fill="#E8B45B" font-family="ui-monospace, monospace" font-size="10">04 RESPOND</text>
+  </g>
+
+  <!-- Layer 3: FastAPI Backend -->
+  <g transform="translate(540, 98)">
+    <rect width="340" height="190" rx="12" fill="#141F33" stroke="#55C6A1" stroke-opacity="0.65"/>
+    <rect width="340" height="3" rx="1.5" fill="#55C6A1"/>
+    <text x="16" y="28" fill="#55C6A1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">03 · FASTAPI BACKEND (PORT 8000)</text>
+    <text x="16" y="54" fill="#EDF2FA" font-family="Inter, sans-serif" font-size="14" font-weight="700">REST API v1 + WebSocket Hub</text>
+
+    <rect x="16" y="70" width="148" height="46" rx="6" fill="#0B1220" stroke="#293851"/>
+    <text x="90" y="90" text-anchor="middle" fill="#EDF2FA" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Auth / CSRF / RBAC</text>
+    <text x="90" y="106" text-anchor="middle" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="9">Argon2id · HttpOnly</text>
+
+    <rect x="176" y="70" width="148" height="46" rx="6" fill="#0B1220" stroke="#293851"/>
+    <text x="250" y="90" text-anchor="middle" fill="#EDF2FA" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Rate Limit &amp; Audit</text>
+    <text x="250" y="106" text-anchor="middle" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="9">Append-only audit_logs</text>
+
+    <rect x="16" y="126" width="148" height="46" rx="6" fill="#0B1220" stroke="#293851"/>
+    <text x="90" y="146" text-anchor="middle" fill="#7695FF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Ingestion &amp; Parsers</text>
+    <text x="90" y="162" text-anchor="middle" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="9">SHA-256 per-user dedup</text>
+
+    <rect x="176" y="126" width="148" height="46" rx="6" fill="#0B1220" stroke="#293851"/>
+    <text x="250" y="146" text-anchor="middle" fill="#E8B45B" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Operations &amp; Reports</text>
+    <text x="250" y="162" text-anchor="middle" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="9">Alerts · Cases · CSV/PDF</text>
+  </g>
+
+  <!-- Layer 4: PostgreSQL -->
+  <g transform="translate(920, 98)">
+    <rect width="224" height="190" rx="12" fill="#141F33" stroke="#E8B45B" stroke-opacity="0.7"/>
+    <rect width="224" height="3" rx="1.5" fill="#E8B45B"/>
+    <text x="16" y="28" fill="#E8B45B" font-family="ui-monospace, monospace" font-size="10" font-weight="700">04 · PERSISTENCE</text>
+    <ellipse cx="112" cy="70" rx="58" ry="16" fill="#1B2A43" stroke="#E8B45B" stroke-width="1.5"/>
+    <path d="M 54 70 V 126 C 54 135 80 142 112 142 C 144 142 170 135 170 126 V 70" fill="#0B1220" stroke="#E8B45B" stroke-width="1.5"/>
+    <ellipse cx="112" cy="96" rx="58" ry="14" fill="none" stroke="#E8B45B" stroke-opacity="0.4"/>
+    <text x="112" y="114" text-anchor="middle" fill="#EDF2FA" font-family="Inter, sans-serif" font-size="13" font-weight="700">PostgreSQL 17</text>
+    <text x="112" y="164" text-anchor="middle" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="10">SQLAlchemy 2 + Alembic</text>
+    <text x="112" y="178" text-anchor="middle" fill="#7D8BA6" font-family="ui-monospace, monospace" font-size="9">6 schema revisions (0001–0006)</text>
+  </g>
+
+  <!-- Bottom Row: Intelligence & Telemetry Subsystems -->
+  <g transform="translate(36, 330)">
+    <rect width="1108" height="168" rx="12" fill="#0B1220" stroke="#22314B"/>
+    <text x="20" y="28" fill="#7695FF" font-family="ui-monospace, monospace" font-size="10" font-weight="700">DETECTION, ML ENGINE &amp; REAL-TIME SUBSYSTEMS</text>
+
+    <rect x="20" y="46" width="252" height="102" rx="10" fill="#141F33" stroke="#F05C6C" stroke-opacity="0.5"/>
+    <text x="36" y="72" fill="#F05C6C" font-family="Inter, sans-serif" font-size="13" font-weight="700">Deterministic Rule Engine</text>
+    <text x="36" y="94" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="10">RB-PORT-001 · RB-EGR-004</text>
+    <text x="36" y="110" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="10">RB-SSH-006 · RB-LAT-005</text>
+    <text x="36" y="132" fill="#55C6A1" font-family="ui-monospace, monospace" font-size="9.5">Zero randomness · explainable</text>
+
+    <rect x="292" y="46" width="252" height="102" rx="10" fill="#141F33" stroke="#4E79FF" stroke-opacity="0.5"/>
+    <text x="308" y="72" fill="#7695FF" font-family="Inter, sans-serif" font-size="13" font-weight="700">ML Engine (scikit-learn)</text>
+    <text x="308" y="94" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="10">Isolation Forest · Joblib</text>
+    <text x="308" y="110" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="10">Feature pipeline + registry</text>
+    <text x="308" y="132" fill="#E8B45B" font-family="ui-monospace, monospace" font-size="9.5">Honest: no fake accuracy</text>
+
+    <rect x="564" y="46" width="252" height="102" rx="10" fill="#141F33" stroke="#55C6A1" stroke-opacity="0.5"/>
+    <text x="580" y="72" fill="#55C6A1" font-family="Inter, sans-serif" font-size="13" font-weight="700">WebSocket Telemetry Hub</text>
+    <text x="580" y="94" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="10">Hashed sensor auth tokens</text>
+    <text x="580" y="110" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="10">Heartbeats · dedup · revoke</text>
+    <text x="580" y="132" fill="#E8B45B" font-family="ui-monospace, monospace" font-size="9.5">Process-local bounded hub</text>
+
+    <rect x="836" y="46" width="252" height="102" rx="10" fill="#141F33" stroke="#E8B45B" stroke-opacity="0.5"/>
+    <text x="852" y="72" fill="#E8B45B" font-family="Inter, sans-serif" font-size="13" font-weight="700">Reporting &amp; Approvals</text>
+    <text x="852" y="94" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="10">Timezone-aware aggregation</text>
+    <text x="852" y="110" fill="#A3ADC0" font-family="ui-monospace, monospace" font-size="10">CSV &amp; PDF report exports</text>
+    <text x="852" y="132" fill="#7695FF" font-family="ui-monospace, monospace" font-size="9.5">Human-in-the-loop only</text>
+  </g>
+
+  <!-- Connector arrows -->
+  <line x1="240" y1="172" x2="274" y2="172" stroke="#4E79FF" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="500" y1="172" x2="536" y2="172" stroke="#55C6A1" stroke-width="2" marker-end="url(#arrowMint)"/>
+  <line x1="880" y1="172" x2="916" y2="172" stroke="#E8B45B" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <line x1="710" y1="288" x2="710" y2="326" stroke="#4E79FF" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="1032" y1="288" x2="1032" y2="326" stroke="#E8B45B" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#arrowAmber)"/>
+</svg>

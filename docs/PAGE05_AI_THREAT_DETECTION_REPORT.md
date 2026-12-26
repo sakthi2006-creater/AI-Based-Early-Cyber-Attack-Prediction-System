@@ -3,7 +3,7 @@
 **Route:** `/detect/overview` (verified in `src/app/routes/AppRoutes.tsx`)  
 **Status:** **BROWSER VERIFIED**  
 **Date:** 2026-12-26  
-**Safety Backup:** `d:\real project\backups\cybershield-page05-detect-20261226-135349` (357 files)  
+**Safety Backup:** `<backup-dir>/cybershield-page05-detect-20261226-135349` (357 files)  
 **Constraints Preserved:** Pages `01`–`04` untouched. Zero backend, DB schema, API contract, auth, or RBAC changes. React Router `7.18.8`, Zod `4.6.7`, and localhost-only Vite (`127.0.0.1`) preserved. **Page 06 and Phase 17 not started.**
 
 ---

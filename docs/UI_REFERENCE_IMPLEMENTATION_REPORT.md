@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-25  
 **Target Reference:** User-supplied reference image (`media_1798213710375_0498935b.jpg`, evaluated at `1536×1024`).  
-**Safety Backup:** `d:\real project\backups\cybershield-ui-ref-20261225-211919` (342 files).  
+**Safety Backup:** `<backup-dir>/cybershield-ui-ref-20261225-211919` (342 files).  
 **Constraints Preserved:** Zero backend, PostgreSQL schema, API contract, authentication, or RBAC changes. React Router `7.18.8`, Zod `4.6.7`, and localhost-only Vite (`127.0.0.1`) preserved. **Phase 17 has not been started.**
 
 ---
