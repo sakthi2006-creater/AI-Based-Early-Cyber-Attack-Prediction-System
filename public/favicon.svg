@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="shieldBorder" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="48%" stop-color="#4E79FF" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <linearGradient id="shieldFill" x1="16" y1="10" x2="48" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#1E1B4B" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#3B0764" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="orbitGrad" x1="4" y1="40" x2="60" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="50%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <linearGradient id="lockGrad" x1="25" y1="20" x2="39" y2="41" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#BAE6FD" />
+    </linearGradient>
+  </defs>
+
+  <!-- Back arc of orbit ring -->
+  <path
+    d="M11 30C6 36 8 44 19 46"
+    stroke="url(#orbitGrad)"
+    stroke-width="2.4"
+    stroke-linecap="round"
+    opacity="0.7"
+  />
+
+  <!-- Outer Shield -->
+  <path
+    d="M32 6L52 13.5V29.5C52 42.5 43.2 52.8 32 58C20.8 52.8 12 42.5 12 29.5V13.5L32 6Z"
+    fill="url(#shieldFill)"
+    stroke="url(#shieldBorder)"
+    stroke-width="3.2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner Shield Highlight -->
+  <path
+    d="M32 11.2L47.2 17V29.2C47.2 39.5 40.3 47.9 32 52.2C23.7 47.9 16.8 39.5 16.8 29.2V17L32 11.2Z"
+    fill="none"
+    stroke="#60A5FA"
+    stroke-opacity="0.38"
+    stroke-width="1.2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Padlock Shackle -->
+  <path
+    d="M26.8 28.5V24.2C26.8 21.3 29.1 19 32 19C34.9 19 37.2 21.3 37.2 24.2V28.5"
+    stroke="url(#lockGrad)"
+    stroke-width="2.8"
+    stroke-linecap="round"
+    fill="none"
+  />
+
+  <!-- Padlock Body -->
+  <rect x="23.5" y="28" width="17" height="13.5" rx="3" fill="url(#lockGrad)" />
+  <!-- Keyhole -->
+  <circle cx="32" cy="33.8" r="1.8" fill="#1E1B4B" />
+  <path d="M32 35.2V38.2" stroke="#1E1B4B" stroke-width="1.8" stroke-linecap="round" />
+
+  <!-- Front sweeping orbit swoosh -->
+  <path
+    d="M8.5 39.5C15 47.5 35.5 48.2 50 36.2C54.6 32.4 57 27.9 55.2 24.5"
+    stroke="url(#orbitGrad)"
+    stroke-width="2.8"
+    stroke-linecap="round"
+    fill="none"
+  />
+
+  <!-- Bottom-right 3 ascending signal bars -->
+  <rect x="44" y="47.5" width="3.2" height="5.5" rx="1.2" fill="#38BDF8" />
+  <rect x="48.8" y="44.2" width="3.2" height="8.8" rx="1.2" fill="#60A5FA" />
+  <rect x="53.6" y="40.5" width="3.2" height="12.5" rx="1.2" fill="#818CF8" />
+</svg>

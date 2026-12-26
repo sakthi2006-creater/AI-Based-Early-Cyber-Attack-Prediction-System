@@ -1,0 +1,81 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+.coverage
+*.local
+
+# Environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Python / FastAPI backend
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local Databases, Dumps & Backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.bak
+*.backup
+backups/
+pg_dumps/
+
+# Local ML Training Outputs & Temporary Artifacts
+backend/ml_artifacts/
+*.joblib
+*.pkl
+*.pickle
+
+# QA, Playwright & Temporary Browser Files
+test-results/
+playwright-report/
+.playwright/
+.pw-tmp/
+ui_all_pages/
+ui_pages/
+ui_reference/
+*.tmp
+
+# Keys & Certificates
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Editor & OS temporary files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
